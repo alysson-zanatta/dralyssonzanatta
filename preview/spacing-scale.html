@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Spacing scale</title>
+<style>
+  .row { display: grid; grid-template-columns: 50px 80px 1fr; align-items: center; gap: 14px; padding: 6px 0; border-top: 1px solid var(--az-line-soft); font-variant-numeric: tabular-nums; font-size: 12px;}
+  .row:first-of-type { border-top: 0;}
+  .row .token { font-weight: 600; color: var(--az-ink-2);}
+  .row .px { color: var(--az-ink-4);}
+  .row .bar { background: var(--az-primary); height: 14px; border-radius: 4px;}
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Espaçamento · base 8 · escala harmônica</div>
+  <div class="row"><span class="token">sp-1</span><span class="px">4 px</span><span class="bar" style="width: 4px"></span></div>
+  <div class="row"><span class="token">sp-2</span><span class="px">8 px</span><span class="bar" style="width: 8px"></span></div>
+  <div class="row"><span class="token">sp-3</span><span class="px">12 px</span><span class="bar" style="width: 12px"></span></div>
+  <div class="row"><span class="token">sp-4</span><span class="px">16 px</span><span class="bar" style="width: 16px"></span></div>
+  <div class="row"><span class="token">sp-5</span><span class="px">24 px</span><span class="bar" style="width: 24px"></span></div>
+  <div class="row"><span class="token">sp-6</span><span class="px">32 px</span><span class="bar" style="width: 32px"></span></div>
+  <div class="row"><span class="token">sp-7</span><span class="px">48 px</span><span class="bar" style="width: 48px"></span></div>
+  <div class="row"><span class="token">sp-8</span><span class="px">64 px</span><span class="bar" style="width: 64px"></span></div>
+  <div class="row"><span class="token">sp-9</span><span class="px">96 px</span><span class="bar" style="width: 96px"></span></div>
+  <div class="row"><span class="token">sp-10</span><span class="px">128 px</span><span class="bar" style="width: 128px"></span></div>
+</div>
+</body></html>

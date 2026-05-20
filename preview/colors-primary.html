@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Primary palette</title>
+<style>
+  .swatches { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }
+  .sw { display: flex; flex-direction: column; gap: 6px; }
+  .sw .chip { aspect-ratio: 1/1; border-radius: 12px; border: 1px solid var(--az-line); }
+  .sw .name { font-size: 11px; font-weight: 600; color: var(--az-ink-2); letter-spacing: 0.02em;}
+  .sw .hex { font-size: 10px; color: var(--az-ink-4); font-variant-numeric: tabular-nums; }
+  .lede { display: flex; gap: 18px; align-items: flex-end; }
+  .lede .big { width: 168px; height: 168px; background: var(--az-primary); border-radius: 16px;}
+  .lede .meta h3 { font-family: var(--az-font-display); font-weight: 500; font-size: 28px; margin: 0 0 4px; color: var(--az-ink);}
+  .lede .meta p { margin: 0; font-size: 13px; color: var(--az-ink-3); max-width: 340px; line-height: 1.5;}
+  .lede .meta .row { display: flex; gap: 14px; font-variant-numeric: tabular-nums; color: var(--az-ink-3); font-size: 12px; margin-top: 12px;}
+  .lede .meta .row b { color: var(--az-ink); font-weight: 600;}
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Cores · Primária</div>
+  <div class="lede">
+    <div class="big"></div>
+    <div class="meta">
+      <h3>Champanhe / cobre</h3>
+      <p>A cor primária do consultório. Carrega autoridade sem soar clínica, e conversa com o aquarela do logotipo.</p>
+      <div class="row"><span><b>HEX</b> #C69863</span><span><b>OKLCH</b> 71% .07 65°</span></div>
+    </div>
+  </div>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#FBF4E8"></div><div class="name">050</div><div class="hex">#FBF4E8</div></div>
+    <div class="sw"><div class="chip" style="background:#F4E7D3"></div><div class="name">100</div><div class="hex">#F4E7D3</div></div>
+    <div class="sw"><div class="chip" style="background:#ECD3B6"></div><div class="name">200</div><div class="hex">#ECD3B6</div></div>
+    <div class="sw"><div class="chip" style="background:#DDB793"></div><div class="name">300</div><div class="hex">#DDB793</div></div>
+    <div class="sw"><div class="chip" style="background:#C69863; border-color: transparent; outline: 2px solid var(--az-primary); outline-offset:-2px"></div><div class="name">500 ·</div><div class="hex">#C69863</div></div>
+    <div class="sw"><div class="chip" style="background:#A87E4D"></div><div class="name">700</div><div class="hex">#A87E4D</div></div>
+    <div class="sw"><div class="chip" style="background:#8B6638"></div><div class="name">800</div><div class="hex">#8B6638</div></div>
+  </div>
+</div>
+</body></html>

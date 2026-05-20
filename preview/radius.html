@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Radius scale</title>
+<style>
+  .row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px;}
+  .item { display: flex; flex-direction: column; gap: 6px; align-items: flex-start;}
+  .shape { width: 100%; aspect-ratio: 1/1; background: var(--az-primary-100); border: 1px solid var(--az-primary-200);}
+  .name { font-size: 11px; font-weight: 600; color: var(--az-ink-2);}
+  .px { font-size: 10px; color: var(--az-ink-4); font-variant-numeric: tabular-nums;}
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Raios de canto</div>
+  <div class="row">
+    <div class="item"><div class="shape" style="border-radius: 4px"></div><span class="name">xs</span><span class="px">4 px · chips, tags</span></div>
+    <div class="item"><div class="shape" style="border-radius: 8px"></div><span class="name">sm</span><span class="px">8 px · inputs (foco)</span></div>
+    <div class="item"><div class="shape" style="border-radius: 12px"></div><span class="name">md</span><span class="px">12 px · inputs, imgs</span></div>
+    <div class="item"><div class="shape" style="border-radius: 20px"></div><span class="name">lg</span><span class="px">20 px · cards</span></div>
+    <div class="item"><div class="shape" style="border-radius: 28px"></div><span class="name">xl</span><span class="px">28 px · heros</span></div>
+    <div class="item"><div class="shape" style="border-radius: 999px"></div><span class="name">pill</span><span class="px">∞ · botões</span></div>
+  </div>
+</div>
+</body></html>

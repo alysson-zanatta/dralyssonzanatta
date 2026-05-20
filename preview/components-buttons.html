@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Buttons</title>
+<style>
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center;}
+  .section-label { font-size: 10px; letter-spacing: 0.18em; color: var(--az-ink-4); font-weight: 600; text-transform: uppercase; margin-bottom: 6px;}
+  .group { display: flex; flex-direction: column; gap: 10px;}
+  .arrow { width: 16px; height: 16px;}
+  /* button base reused from colors_and_type.css */
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Componentes · Botões</div>
+
+  <div class="group">
+    <span class="section-label">Primário · CTA (Agendar / WhatsApp)</span>
+    <div class="row">
+      <a class="az-btn az-btn--primary">Agendar avaliação
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a class="az-btn az-btn--primary" style="padding: 12px 22px; font-size: 14px;">Falar no WhatsApp</a>
+      <a class="az-btn az-btn--primary" style="padding: 10px 18px; font-size: 13px;">Pequeno</a>
+    </div>
+  </div>
+
+  <div class="group">
+    <span class="section-label">Secundário · navegação contextual</span>
+    <div class="row">
+      <a class="az-btn az-btn--ghost">Sobre o doutor</a>
+      <a class="az-btn az-btn--soft">Ver especialidades</a>
+      <a class="az-btn" style="background: transparent; color: var(--az-primary-700); padding: 14px 4px;">
+        Saiba mais
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="group">
+    <span class="section-label">Estados</span>
+    <div class="row">
+      <a class="az-btn az-btn--primary">Padrão</a>
+      <a class="az-btn az-btn--primary" style="background: var(--az-primary-700);">Hover</a>
+      <a class="az-btn az-btn--primary" style="background: var(--az-primary-800); transform: translateY(1px); box-shadow: none;">Press</a>
+      <a class="az-btn az-btn--primary" style="background: var(--az-primary-200); color: var(--az-primary-800); box-shadow: none; cursor: not-allowed;">Desabilitado</a>
+    </div>
+  </div>
+</div>
+</body></html>

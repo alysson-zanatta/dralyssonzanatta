@@ -1,0 +1,215 @@
+/* ------------------------------------------------------------------
+   Dr. Alysson Zanatta — Design Tokens
+   Ginecologia · Endometriose · Cirurgia Ginecológica Laparoscópica
+   ------------------------------------------------------------------ */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:wght@300;400;500;600;700&display=swap");
+
+:root {
+  /* ---------- BRAND COLOR ---------- */
+  --az-primary:        #C69863;   /* champanhe / cobre — brand primary  */
+  --az-primary-700:    #A87E4D;   /* darker on hover / focus            */
+  --az-primary-800:    #8B6638;   /* deepest, for press / type accent   */
+  --az-primary-300:    #DDB793;   /* hover surfaces                     */
+  --az-primary-200:    #ECD3B6;   /* highlight pill / underlines        */
+  --az-primary-100:    #F4E7D3;   /* soft tint / chip background        */
+  --az-primary-050:    #FBF4E8;   /* whisper tint                       */
+
+  /* ---------- SUPPORTING WARM NEUTRALS ---------- */
+  --az-bg:             #FFFFFF;   /* page background (per briefing)      */
+  --az-bg-cream:       #FBF7F1;   /* alt section background, “marfim”    */
+  --az-bg-sand:        #F4ECDF;   /* deeper warm wash                    */
+  --az-surface:        #FFFFFF;   /* card surface                        */
+
+  /* Neutrals lean warm; chroma ≤ 0.012 — never cold grey */
+  --az-ink:            #2A211A;   /* deepest text (headlines, on cream)  */
+  --az-ink-2:          #3D3128;   /* default body text                   */
+  --az-ink-3:          #6B5B4F;   /* secondary text                      */
+  --az-ink-4:          #9A8B7E;   /* tertiary / metadata                 */
+  --az-line:           #E8DDD0;   /* hairline borders                    */
+  --az-line-soft:      #F1E9DC;   /* subtle dividers                     */
+
+  /* ---------- SEMANTIC ---------- */
+  --az-success:        #6F8E62;   /* sage — never minty                  */
+  --az-warning:        #C28E3A;   /* amber, harmonised with primary      */
+  --az-danger:         #B45A4F;   /* terracotta — never red              */
+  --az-info:           #5A7A8E;   /* slate blue, low-sat                 */
+
+  /* ---------- TYPE FAMILIES ---------- */
+  --az-font-display:   "Cormorant Garamond", "Tenor Sans", "Georgia", serif;
+  --az-font-body:      "Nunito Sans", "Helvetica Neue", system-ui, sans-serif;
+  --az-font-eyebrow:   "Nunito Sans", system-ui, sans-serif;
+
+  /* ---------- TYPE SCALE (clamps where useful) ---------- */
+  --az-fs-display-xl:  clamp(56px, 6.4vw, 88px);  /* hero serif          */
+  --az-fs-display-lg:  clamp(44px, 4.6vw, 64px);  /* section title       */
+  --az-fs-display-md:  clamp(32px, 3.2vw, 44px);  /* card title          */
+  --az-fs-display-sm:  28px;                       /* small heading       */
+  --az-fs-body-lg:     19px;
+  --az-fs-body:        16px;
+  --az-fs-body-sm:     14px;
+  --az-fs-eyebrow:     12px;                       /* tracked uppercase   */
+
+  --az-lh-display:     1.05;
+  --az-lh-heading:     1.18;
+  --az-lh-body:        1.55;
+  --az-lh-tight:       1.35;
+
+  --az-tracking-eyebrow: 0.22em;
+  --az-tracking-button:  0.04em;
+  --az-tracking-display: -0.01em;
+
+  /* ---------- SPACING (8px base, tighter at low end for med-luxe) ---- */
+  --az-sp-1:  4px;
+  --az-sp-2:  8px;
+  --az-sp-3:  12px;
+  --az-sp-4:  16px;
+  --az-sp-5:  24px;
+  --az-sp-6:  32px;
+  --az-sp-7:  48px;
+  --az-sp-8:  64px;
+  --az-sp-9:  96px;
+  --az-sp-10: 128px;
+
+  /* ---------- RADIUS ---------- */
+  --az-r-xs:  4px;
+  --az-r-sm:  8px;
+  --az-r-md:  12px;
+  --az-r-lg:  20px;
+  --az-r-xl:  28px;
+  --az-r-pill: 999px;
+
+  /* ---------- SHADOW (soft, warm, never blue) ---------- */
+  --az-shadow-xs: 0 1px 2px rgba(58, 40, 22, 0.06);
+  --az-shadow-sm: 0 6px 14px -8px rgba(58, 40, 22, 0.18);
+  --az-shadow-md: 0 18px 36px -22px rgba(58, 40, 22, 0.28);
+  --az-shadow-lg: 0 32px 60px -28px rgba(58, 40, 22, 0.32);
+  --az-shadow-cta:0 14px 28px -14px rgba(168, 126, 77, 0.55);
+}
+
+/* ------------------------------------------------------------------
+   SEMANTIC ELEMENT STYLES
+   ------------------------------------------------------------------ */
+
+body, .az-body {
+  font-family: var(--az-font-body);
+  color: var(--az-ink-2);
+  background: var(--az-bg);
+  font-size: var(--az-fs-body);
+  line-height: var(--az-lh-body);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+.az-display-xl,
+h1.az {
+  font-family: var(--az-font-display);
+  font-weight: 500;
+  font-size: var(--az-fs-display-xl);
+  line-height: var(--az-lh-display);
+  letter-spacing: var(--az-tracking-display);
+  color: var(--az-ink);
+  text-wrap: balance;
+}
+
+.az-display-lg, h2.az {
+  font-family: var(--az-font-display);
+  font-weight: 500;
+  font-size: var(--az-fs-display-lg);
+  line-height: var(--az-lh-display);
+  letter-spacing: var(--az-tracking-display);
+  color: var(--az-ink);
+  text-wrap: balance;
+}
+
+.az-display-md, h3.az {
+  font-family: var(--az-font-display);
+  font-weight: 500;
+  font-size: var(--az-fs-display-md);
+  line-height: var(--az-lh-heading);
+  color: var(--az-ink);
+}
+
+.az-display-sm, h4.az {
+  font-family: var(--az-font-display);
+  font-weight: 500;
+  font-size: var(--az-fs-display-sm);
+  line-height: var(--az-lh-heading);
+  color: var(--az-ink);
+}
+
+.az-italic-accent {
+  font-family: var(--az-font-display);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--az-primary-700);
+}
+
+.az-eyebrow {
+  font-family: var(--az-font-eyebrow);
+  font-size: var(--az-fs-eyebrow);
+  letter-spacing: var(--az-tracking-eyebrow);
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--az-primary-700);
+}
+
+.az-lead {
+  font-size: var(--az-fs-body-lg);
+  line-height: var(--az-lh-body);
+  color: var(--az-ink-3);
+  text-wrap: pretty;
+}
+
+p.az, .az-body-text {
+  color: var(--az-ink-2);
+  font-size: var(--az-fs-body);
+  line-height: var(--az-lh-body);
+  text-wrap: pretty;
+}
+
+.az-meta {
+  font-size: var(--az-fs-body-sm);
+  color: var(--az-ink-4);
+}
+
+/* ------------------------------------------------------------------
+   BUTTONS (referenced from preview cards + UI kit)
+   ------------------------------------------------------------------ */
+
+.az-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--az-font-body);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: var(--az-tracking-button);
+  padding: 16px 28px;
+  border-radius: var(--az-r-pill);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease, color 180ms ease;
+  text-decoration: none;
+  line-height: 1;
+}
+.az-btn--primary {
+  background: var(--az-primary);
+  color: #fff;
+  box-shadow: var(--az-shadow-cta);
+}
+.az-btn--primary:hover { background: var(--az-primary-700); }
+.az-btn--primary:active { transform: translateY(1px); }
+
+.az-btn--ghost {
+  background: transparent;
+  color: var(--az-ink);
+  border-color: var(--az-ink);
+}
+.az-btn--ghost:hover { background: var(--az-ink); color: #fff; }
+
+.az-btn--soft {
+  background: var(--az-primary-100);
+  color: var(--az-primary-800);
+}
+.az-btn--soft:hover { background: var(--az-primary-200); }

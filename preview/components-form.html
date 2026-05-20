@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Form elements</title>
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px;}
+  .field { display: flex; flex-direction: column; gap: 6px;}
+  .field label { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--az-ink-3);}
+  .field input, .field textarea, .field select {
+    border: 1px solid var(--az-line); border-radius: 12px; padding: 12px 14px;
+    font-family: var(--az-font-body); font-size: 14px; color: var(--az-ink);
+    background: #fff; outline: none;
+  }
+  .field input:focus { border-color: var(--az-primary); box-shadow: 0 0 0 4px var(--az-primary-100);}
+  .field.helper .help { font-size: 11px; color: var(--az-ink-4);}
+  .field.error input { border-color: var(--az-danger); background: #FDF6F4;}
+  .field.error .help { color: var(--az-danger);}
+
+  .check { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--az-ink-2);}
+  .check .box { width: 18px; height: 18px; border-radius: 5px; border: 1.5px solid var(--az-line); background: #fff; flex: 0 0 18px;}
+  .check.checked .box { background: var(--az-primary); border-color: var(--az-primary); position: relative;}
+  .check.checked .box::after { content: ""; position: absolute; left: 4px; top: 2px; width: 5px; height: 9px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg);}
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Componentes · Formulário (contato / agendamento)</div>
+  <div class="grid">
+    <div class="field"><label>Nome completo</label><input value="Mariana Aparecida" /></div>
+    <div class="field helper"><label>WhatsApp</label><input value="(61) 9 9876-5432" /><span class="help">Usado apenas para retorno do agendamento.</span></div>
+    <div class="field"><label>Especialidade</label>
+      <select><option>Endometriose</option><option>Infertilidade feminina</option><option>Cólicas e dor pélvica</option></select>
+    </div>
+    <div class="field error"><label>E-mail</label><input value="marianaapareciida" /><span class="help">Endereço de e-mail incompleto.</span></div>
+  </div>
+  <div class="field"><label>Mensagem (opcional)</label><textarea rows="3">Convivo com dor pélvica há dois anos e gostaria de uma avaliação.</textarea></div>
+  <div class="check checked"><div class="box"></div><div>Concordo com o uso dos meus dados, conforme a política de privacidade. As informações ficam restritas ao consultório.</div></div>
+</div>
+</body></html>

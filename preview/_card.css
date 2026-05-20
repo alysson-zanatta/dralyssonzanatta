@@ -1,0 +1,29 @@
+/* Shared chrome for every preview/*.html card.
+   Cards are ~700×<height>px. Outside the card frame: white. */
+@import url("../colors_and_type.css");
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: var(--az-font-body);
+  color: var(--az-ink-2);
+  -webkit-font-smoothing: antialiased;
+}
+.card {
+  box-sizing: border-box;
+  width: 700px;
+  padding: 28px 32px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.card-eyebrow {
+  font-family: var(--az-font-eyebrow);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  font-weight: 600;
+  color: var(--az-ink-4);
+  text-transform: uppercase;
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Neutrals & surfaces</title>
+<style>
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .sw .chip { aspect-ratio: 16/10; border-radius: 10px; border: 1px solid var(--az-line); }
+  .sw .name { font-size: 11px; font-weight: 600; color: var(--az-ink-2); margin-top: 6px;}
+  .sw .hex { font-size: 10px; color: var(--az-ink-4); font-variant-numeric: tabular-nums;}
+  .surface-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  .surface { padding: 18px 16px; border-radius: 14px; border: 1px solid var(--az-line);}
+  .surface h4 { font-family: var(--az-font-display); font-size: 18px; margin: 0 0 4px; color: var(--az-ink);}
+  .surface p { margin: 0; font-size: 12px; color: var(--az-ink-3); }
+  .surface.cream { background: var(--az-bg-cream); }
+  .surface.sand  { background: var(--az-bg-sand); }
+  .surface.white { background: #fff; }
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Cores · Neutros & superfícies</div>
+  <div class="surface-row">
+    <div class="surface white"><h4>Branco puro</h4><p>Página principal · cards primários · formulários.</p></div>
+    <div class="surface cream"><h4>Marfim</h4><p>Seções alternadas · heros · blocos de citação.</p></div>
+    <div class="surface sand"><h4>Areia</h4><p>Faixas de destaque · ornamentos do logo.</p></div>
+  </div>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:#2A211A"></div><div class="name">Tinta</div><div class="hex">#2A211A</div></div>
+    <div class="sw"><div class="chip" style="background:#3D3128"></div><div class="name">Tinta 2</div><div class="hex">#3D3128</div></div>
+    <div class="sw"><div class="chip" style="background:#6B5B4F"></div><div class="name">Tinta 3</div><div class="hex">#6B5B4F</div></div>
+    <div class="sw"><div class="chip" style="background:#9A8B7E"></div><div class="name">Tinta 4</div><div class="hex">#9A8B7E</div></div>
+    <div class="sw"><div class="chip" style="background:#E8DDD0"></div><div class="name">Linha</div><div class="hex">#E8DDD0</div></div>
+    <div class="sw"><div class="chip" style="background:#F1E9DC"></div><div class="name">Linha soft</div><div class="hex">#F1E9DC</div></div>
+    <div class="sw"><div class="chip" style="background:#FBF7F1"></div><div class="name">Marfim</div><div class="hex">#FBF7F1</div></div>
+    <div class="sw"><div class="chip" style="background:#FFFFFF"></div><div class="name">Branco</div><div class="hex">#FFFFFF</div></div>
+  </div>
+</div>
+</body></html>

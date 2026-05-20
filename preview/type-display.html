@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Display typography</title>
+<style>
+  .item { display: grid; grid-template-columns: 70px 1fr; gap: 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--az-line-soft);}
+  .item:first-of-type { border-top: 0;}
+  .item .tag { font-size: 10px; letter-spacing: 0.18em; color: var(--az-ink-4); font-weight: 600; text-transform: uppercase;}
+  .specimen { font-family: var(--az-font-display); color: var(--az-ink); font-weight: 500; line-height: 1.05; letter-spacing: -0.01em;}
+  .meta { font-size: 10px; color: var(--az-ink-4); margin-top: 4px;}
+  .accent { color: var(--az-primary-700); font-style: italic;}
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Tipografia · Display · Cormorant Garamond 500</div>
+  <div class="item"><div class="tag">XL · 88</div><div><div class="specimen" style="font-size: 60px">Cuidar de <span class="accent">você</span>.</div><div class="meta">Hero · ≤ 8 colunas · text-wrap: balance</div></div></div>
+  <div class="item"><div class="tag">LG · 56</div><div><div class="specimen" style="font-size: 44px">Sobre a clínica</div><div class="meta">Section title · sentence case</div></div></div>
+  <div class="item"><div class="tag">MD · 36</div><div><div class="specimen" style="font-size: 32px">Endometriose tem tratamento</div><div class="meta">Card title</div></div></div>
+  <div class="item"><div class="tag">SM · 28</div><div><div class="specimen" style="font-size: 24px">Trajetória médica</div><div class="meta">Sub-heading / list title</div></div></div>
+</div>
+</body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Semantic colors</title>
+<style>
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .sw { display: flex; flex-direction: column; gap: 6px;}
+  .sw .chip { aspect-ratio: 4/3; border-radius: 12px; display: flex; align-items: flex-end; padding: 12px; color: #fff; font-weight: 600; font-size: 12px;}
+  .sw .name { font-size: 11px; font-weight: 600; color: var(--az-ink-2);}
+  .sw .hex { font-size: 10px; color: var(--az-ink-4); font-variant-numeric: tabular-nums;}
+  .pills { display: flex; gap: 8px; flex-wrap: wrap;}
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600;}
+  .pill .dot { width: 8px; height: 8px; border-radius: 999px;}
+  .p-ok { background: #EEF2EA; color: #4D6A41;} .p-ok .dot { background: #6F8E62;}
+  .p-warn { background: #FBF1DD; color: #8B6121;} .p-warn .dot { background: #C28E3A;}
+  .p-danger { background: #FBEAE7; color: #8C3F35;} .p-danger .dot { background: #B45A4F;}
+  .p-info { background: #E9EFF3; color: #3F5666;} .p-info .dot { background: #5A7A8E;}
+  .note { font-size: 12px; color: var(--az-ink-4); margin: 0;}
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Cores · Semânticas (dessaturadas, quentes)</div>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:#6F8E62">Sage</div><div class="name">Success</div><div class="hex">#6F8E62</div></div>
+    <div class="sw"><div class="chip" style="background:#C28E3A">Âmbar</div><div class="name">Warning</div><div class="hex">#C28E3A</div></div>
+    <div class="sw"><div class="chip" style="background:#B45A4F">Terracota</div><div class="name">Danger</div><div class="hex">#B45A4F</div></div>
+    <div class="sw"><div class="chip" style="background:#5A7A8E">Ardósia</div><div class="name">Info</div><div class="hex">#5A7A8E</div></div>
+  </div>
+  <div class="pills">
+    <span class="pill p-ok"><span class="dot"></span>Consulta confirmada</span>
+    <span class="pill p-warn"><span class="dot"></span>Preparo necessário</span>
+    <span class="pill p-danger"><span class="dot"></span>Reagendar</span>
+    <span class="pill p-info"><span class="dot"></span>Aguardando retorno</span>
+  </div>
+  <p class="note">Vermelho, verde-menta e azul-royal são proibidos. Toda cor semântica respeita a paleta quente da marca.</p>
+</div>
+</body></html>

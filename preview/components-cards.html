@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="_card.css" />
+<title>Cards & content blocks</title>
+<style>
+  body { background: #FBF7F1;}
+  .card { background: #FBF7F1;}
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px;}
+  .feature {
+    background: #fff; border-radius: 20px; padding: 24px;
+    border: 1px solid var(--az-line); display: flex; flex-direction: column; gap: 10px;
+    box-shadow: 0 18px 36px -22px rgba(58,40,22,.18);
+  }
+  .feature .ic {
+    width: 44px; height: 44px; border-radius: 14px; background: var(--az-primary-100);
+    display: grid; place-items: center; color: var(--az-primary-700);
+  }
+  .feature h4 { font-family: var(--az-font-display); font-weight: 500; font-size: 22px; margin: 6px 0 0; color: var(--az-ink);}
+  .feature p { margin: 0; font-size: 13px; color: var(--az-ink-3); line-height: 1.5;}
+  .feature .more { font-size: 13px; font-weight: 600; color: var(--az-primary-700); margin-top: 8px; display: inline-flex; gap: 6px; align-items: center;}
+
+  .quote {
+    background: #fff; border-radius: 20px; padding: 22px 24px;
+    border: 1px solid var(--az-line);
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .quote .mark { font-family: var(--az-font-display); font-size: 64px; line-height: 0.5; color: var(--az-primary); height: 28px;}
+  .quote p { font-family: var(--az-font-display); font-style: italic; font-weight: 500; font-size: 20px; line-height: 1.35; margin: 0; color: var(--az-ink);}
+  .quote .who { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--az-ink-3);}
+  .quote .avatar { width: 28px; height: 28px; border-radius: 999px; background: linear-gradient(135deg, var(--az-primary-200), var(--az-primary-300));}
+</style>
+</head><body>
+<div class="card">
+  <div class="card-eyebrow">Componentes · Cards</div>
+  <div class="grid">
+    <div class="feature">
+      <div class="ic">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c3 4 6 6 6 11a6 6 0 11-12 0c0-5 3-7 6-11z"/></svg>
+      </div>
+      <h4>Endometriose</h4>
+      <p>Investigação cuidadosa e tratamento clínico-cirúrgico de uma das doenças mais subdiagnosticadas da saúde da mulher.</p>
+      <span class="more">Conhecer o tratamento →</span>
+    </div>
+    <div class="quote">
+      <div class="mark">“</div>
+      <p>Pela primeira vez senti que alguém me ouvia sem pressa. O diagnóstico mudou a minha vida.</p>
+      <div class="who"><div class="avatar"></div>Paciente · 34 anos · Brasília</div>
+    </div>
+  </div>
+</div>
+</body></html>
