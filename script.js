@@ -7,8 +7,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const screens = document.querySelectorAll("main.screen");
   const navLinks = document.querySelectorAll(".nav-link");
   const brandLogo = document.querySelector(".nav-brand");
+  const navToggle = document.getElementById("nav-toggle");
+  const navLinksContainer = document.querySelector(".nav-links");
 
   function navigateTo(screenId) {
+    // Fechar menu mobile se estiver aberto
+    if (navToggle && navLinksContainer) {
+      navToggle.classList.remove("is-active");
+      navLinksContainer.classList.remove("is-open");
+    }
+
     // 1. Ocultar todas as telas
     screens.forEach(screen => {
       screen.classList.remove("is-active", "fade-in");
@@ -41,11 +49,28 @@ document.addEventListener("DOMContentLoaded", () => {
   // Event Listeners para a barra de navegação
   navLinks.forEach(link => {
     link.addEventListener("click", (e) => {
-      e.preventDefault();
       const target = link.getAttribute("data-target");
-      navigateTo(target);
+      if (target) {
+        e.preventDefault();
+        navigateTo(target);
+      } else {
+        // Fechar menu mobile para links externos
+        if (navToggle && navLinksContainer) {
+          navToggle.classList.remove("is-active");
+          navLinksContainer.classList.remove("is-open");
+        }
+      }
     });
   });
+
+  // Toggle do menu hambúrguer para mobile
+  if (navToggle && navLinksContainer) {
+    navToggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      navToggle.classList.toggle("is-active");
+      navLinksContainer.classList.toggle("is-open");
+    });
+  }
 
   // Logotipo leva para a Home
   if (brandLogo) {
@@ -67,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // --- WHATSAPP PRESETS ---
-  const wpNumber = "5561999225358";
+  const wpNumber = "556132221550";
   const wpDefaultMsg = encodeURIComponent("Olá! Gostaria de agendar uma consulta de avaliação com o Dr. Alysson Zanatta.");
   const wpLinks = document.querySelectorAll(".btn-whatsapp-action");
 
