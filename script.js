@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------
-   Dr. Alysson Zanatta — Comportamento Dinâmico (SPA)
+   Dr. Alysson Zanatta, Comportamento Dinâmico (SPA)
    ------------------------------------------------------------------ */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // --- WHATSAPP PRESETS ---
-  const wpNumber = "556132221550";
+  const wpNumber = "5561999225258";
   const wpDefaultMsg = encodeURIComponent("Olá! Gostaria de agendar uma consulta de avaliação com o Dr. Alysson Zanatta.");
   const wpLinks = document.querySelectorAll(".btn-whatsapp-action");
 

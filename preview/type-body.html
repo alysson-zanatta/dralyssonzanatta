@@ -1,37 +1,87 @@
 <!doctype html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="_card.css" />
-<title>Body typography</title>
-<style>
-  .item { display: grid; grid-template-columns: 90px 1fr; gap: 18px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--az-line-soft);}
-  .item:first-of-type { border-top: 0;}
-  .item .tag { font-size: 10px; letter-spacing: 0.18em; color: var(--az-ink-4); font-weight: 600; text-transform: uppercase;}
-  .meta { font-size: 10px; color: var(--az-ink-4); margin-top: 4px; font-family: var(--az-font-body);}
-  p { margin: 0; max-width: 52ch; }
-</style>
-</head><body>
-<div class="card">
-  <div class="card-eyebrow">Tipografia · Texto · Nunito Sans</div>
+<html lang="pt-BR">
 
-  <div class="item"><div class="tag">Lead · 19</div><div>
-    <p style="font-size: 19px; line-height: 1.55; color: var(--az-ink-3);">Há mais de vinte anos, o consultório acolhe mulheres com endometriose, dor pélvica e infertilidade — sem pressa, sem promessa, sem julgamento.</p>
-    <div class="meta">19 / 30 · 400 · cor: tinta-3</div>
-  </div></div>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="_card.css" />
+  <title>Body typography</title>
+  <style>
+    .item {
+      display: grid;
+      grid-template-columns: 90px 1fr;
+      gap: 18px;
+      align-items: baseline;
+      padding: 12px 0;
+      border-top: 1px solid var(--az-line-soft);
+    }
 
-  <div class="item"><div class="tag">Body · 16</div><div>
-    <p style="font-size: 16px; line-height: 1.6; color: var(--az-ink-2);">O atendimento começa por uma consulta longa, em que escutamos sua história. Só depois disso pedimos exames, e só depois deles indicamos uma cirurgia — quando ela é, de fato, o caminho.</p>
-    <div class="meta">16 / 26 · 400 · cor: tinta-2 · max-width 64ch</div>
-  </div></div>
+    .item:first-of-type {
+      border-top: 0;
+    }
 
-  <div class="item"><div class="tag">Small · 14</div><div>
-    <p style="font-size: 14px; line-height: 1.55; color: var(--az-ink-3);">SEPS 707/909 — Centro Médico Júlio Adnet, Bloco B, Salas 320 e 321 — Brasília / DF.</p>
-    <div class="meta">14 / 22 · 400 · cor: tinta-3</div>
-  </div></div>
+    .item .tag {
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      color: var(--az-ink-4);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
 
-  <div class="item"><div class="tag">Meta · 13</div><div>
-    <p style="font-size: 13px; color: var(--az-ink-4);">CRM 19471/DF · RQE 11186/DF · Publicado em conformidade com a Resolução CFM nº 1.974/2011.</p>
-    <div class="meta">13 / 1.5 · cor: tinta-4</div>
-  </div></div>
-</div>
-</body></html>
+    .meta {
+      font-size: 10px;
+      color: var(--az-ink-4);
+      margin-top: 4px;
+      font-family: var(--az-font-body);
+    }
+
+    p {
+      margin: 0;
+      max-width: 52ch;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="card-eyebrow">Tipografia · Texto · Nunito Sans</div>
+
+    <div class="item">
+      <div class="tag">Lead · 19</div>
+      <div>
+        <p style="font-size: 19px; line-height: 1.55; color: var(--az-ink-3);">Há mais de vinte anos, o consultório
+          acolhe mulheres com endometriose, dor pélvica e infertilidade, sem pressa, sem promessa, sem julgamento.</p>
+        <div class="meta">19 / 30 · 400 · cor: tinta-3</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="tag">Body · 16</div>
+      <div>
+        <p style="font-size: 16px; line-height: 1.6; color: var(--az-ink-2);">O atendimento começa por uma consulta
+          longa, em que escutamos sua história. Só depois disso pedimos exames, e só depois deles indicamos uma
+          cirurgia, quando ela é, de fato, o caminho.</p>
+        <div class="meta">16 / 26 · 400 · cor: tinta-2 · max-width 64ch</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="tag">Small · 14</div>
+      <div>
+        <p style="font-size: 14px; line-height: 1.55; color: var(--az-ink-3);">SEPS 707/909, Centro Médico Júlio Adnet,
+          Bloco B, Salas 320 e 321, Brasília / DF.</p>
+        <div class="meta">14 / 22 · 400 · cor: tinta-3</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="tag">Meta · 13</div>
+      <div>
+        <p style="font-size: 13px; color: var(--az-ink-4);">CRM 19471/DF · RQE 11186/DF · Publicado em conformidade com
+          a Resolução CFM nº 1.974/2011.</p>
+        <div class="meta">13 / 1.5 · cor: tinta-4</div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

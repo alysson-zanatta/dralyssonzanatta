@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------
-   Dr. Alysson Zanatta — Layout, Grids e Animações
+   Dr. Alysson Zanatta, Layout, Grids e Animações
    ------------------------------------------------------------------ */
 
 @import url("./colors_and_type.css");
@@ -371,9 +371,11 @@ main.screen {
   .specialty-grid--5items {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .specialty-grid--5items .specialty-card {
     grid-column: span 2 !important;
   }
+
   /* Centering the 5th card on tablet */
   .specialty-grid--5items .specialty-card:nth-child(5) {
     grid-column: 2 / span 2 !important;
@@ -386,6 +388,7 @@ main.screen {
     flex-direction: column;
     gap: var(--az-sp-5);
   }
+
   .specialty-grid--5items .specialty-card {
     grid-column: auto !important;
   }
@@ -405,13 +408,16 @@ main.screen {
     grid-template-columns: repeat(6, 1fr);
     gap: var(--az-sp-4);
   }
+
   .philosophy-grid--5cols .philosophy-card {
     grid-column: span 2;
   }
+
   /* Centering the 4th and 5th cards on the second row */
   .philosophy-grid--5cols .philosophy-card:nth-child(4) {
     grid-column: 2 / span 2;
   }
+
   .philosophy-grid--5cols .philosophy-card:nth-child(5) {
     grid-column: 4 / span 2;
   }
@@ -423,6 +429,7 @@ main.screen {
     flex-direction: column;
     gap: var(--az-sp-4);
   }
+
   .philosophy-grid--5cols .philosophy-card {
     grid-column: auto !important;
   }
@@ -600,13 +607,13 @@ main.screen {
 .timeline {
   list-style: none;
   position: relative;
-  padding-left: var(--az-sp-6);
+  padding-left: 0;
 }
 
 .timeline::before {
   content: "";
   position: absolute;
-  left: 31px;
+  left: 10px;
   top: 8px;
   bottom: 8px;
   width: 1px;
@@ -615,9 +622,10 @@ main.screen {
 
 .timeline li {
   display: flex;
-  gap: var(--az-sp-5);
+  gap: var(--az-sp-4);
   margin-bottom: var(--az-sp-5);
   position: relative;
+  padding-left: 30px;
 }
 
 .timeline li:last-child {
@@ -629,15 +637,16 @@ main.screen {
   font-size: var(--az-fs-display-sm);
   color: var(--az-primary-700);
   font-weight: 600;
-  width: 70px;
-  text-align: right;
+  width: 100px;
+  text-align: left;
   flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .timeline li::after {
   content: "";
   position: absolute;
-  left: 28px;
+  left: 7px;
   top: 10px;
   width: 7px;
   height: 7px;
@@ -1284,18 +1293,19 @@ main.screen {
   }
 
   .timeline::before {
-    left: 11px;
+    left: 10px;
   }
 
   .timeline li::after {
-    left: 8px;
+    left: 7px;
   }
 
   .timeline-year {
-    width: 60px;
+    width: 100px;
     font-size: 18px;
     text-align: left;
-    padding-left: var(--az-sp-4);
+    padding-left: 0;
+    white-space: nowrap;
   }
 
   .footer-grid {
@@ -1518,6 +1528,7 @@ main.screen {
   .authority-grid {
     grid-template-columns: 1fr;
   }
+
   .authority-creds {
     position: static;
   }
@@ -1596,6 +1607,7 @@ main.screen {
   .clinic-gallery {
     grid-template-columns: 1fr;
   }
+
   .clinic-gallery-item--featured {
     grid-column: auto;
     aspect-ratio: 4/3;
@@ -1749,7 +1761,7 @@ main.screen {
     left: 24px;
     transform: translate(-50%, 0);
   }
-  
+
   .process-step:hover .process-step-badge {
     transform: translate(-50%, -1px) scale(1.05);
   }

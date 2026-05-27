@@ -1,45 +1,121 @@
 <!doctype html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="_card.css" />
-<title>Voice & tone</title>
-<style>
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px;}
-  .col { background: #fff; border: 1px solid var(--az-line); border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px;}
-  .col.yes { border-color: var(--az-primary-200); background: var(--az-primary-050);}
-  .col.no  { border-color: #EFD8D2; background: #FCF5F3;}
-  .col h4 { margin: 0; font-family: var(--az-font-body); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700;}
-  .col.yes h4 { color: var(--az-primary-800);}
-  .col.no h4 { color: #8C3F35;}
-  .col ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px;}
-  .col li { font-size: 13px; line-height: 1.45; color: var(--az-ink-2); display: flex; gap: 8px;}
-  .col li::before { content: ""; flex: 0 0 6px; width: 6px; height: 6px; border-radius: 999px; margin-top: 7px;}
-  .col.yes li::before { background: var(--az-primary);}
-  .col.no  li::before { background: #B45A4F;}
-  .col li em { font-family: var(--az-font-display); font-style: italic; color: var(--az-ink); font-weight: 500;}
-</style>
-</head><body>
-<div class="card">
-  <div class="card-eyebrow">Marca · Tom de voz</div>
-  <div class="grid">
-    <div class="col yes">
-      <h4>Diga assim</h4>
-      <ul>
-        <li><em>“Endometriose tem tratamento — e ele começa por ouvir você.”</em></li>
-        <li><em>“Recebo cada paciente com tempo. A consulta é longa porque a história importa.”</em></li>
-        <li><em>“Agendar avaliação”</em></li>
-        <li><em>“Falar com a secretaria”</em></li>
-      </ul>
-    </div>
-    <div class="col no">
-      <h4>Evite</h4>
-      <ul>
-        <li><em>“Cirurgia revolucionária”</em> · promete resultado</li>
-        <li><em>“Garanta sua vaga, últimas datas”</em> · urgência falsa</li>
-        <li><em>“Dr. Alysson é o melhor de Brasília”</em> · veda do CFM</li>
-        <li><em>“Olá, querida 💖”</em> · emoji + diminutivo</li>
-      </ul>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="_card.css" />
+  <title>Voice & tone</title>
+  <style>
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .col {
+      background: #fff;
+      border: 1px solid var(--az-line);
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .col.yes {
+      border-color: var(--az-primary-200);
+      background: var(--az-primary-050);
+    }
+
+    .col.no {
+      border-color: #EFD8D2;
+      background: #FCF5F3;
+    }
+
+    .col h4 {
+      margin: 0;
+      font-family: var(--az-font-body);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .col.yes h4 {
+      color: var(--az-primary-800);
+    }
+
+    .col.no h4 {
+      color: #8C3F35;
+    }
+
+    .col ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .col li {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--az-ink-2);
+      display: flex;
+      gap: 8px;
+    }
+
+    .col li::before {
+      content: "";
+      flex: 0 0 6px;
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      margin-top: 7px;
+    }
+
+    .col.yes li::before {
+      background: var(--az-primary);
+    }
+
+    .col.no li::before {
+      background: #B45A4F;
+    }
+
+    .col li em {
+      font-family: var(--az-font-display);
+      font-style: italic;
+      color: var(--az-ink);
+      font-weight: 500;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="card-eyebrow">Marca · Tom de voz</div>
+    <div class="grid">
+      <div class="col yes">
+        <h4>Diga assim</h4>
+        <ul>
+          <li><em>“Endometriose tem tratamento, e ele começa por ouvir você.”</em></li>
+          <li><em>“Recebo cada paciente com tempo. A consulta é longa porque a história importa.”</em></li>
+          <li><em>“Agendar avaliação”</em></li>
+          <li><em>“Falar com a secretaria”</em></li>
+        </ul>
+      </div>
+      <div class="col no">
+        <h4>Evite</h4>
+        <ul>
+          <li><em>“Cirurgia revolucionária”</em> · promete resultado</li>
+          <li><em>“Garanta sua vaga, últimas datas”</em> · urgência falsa</li>
+          <li><em>“Dr. Alysson é o melhor de Brasília”</em> · veda do CFM</li>
+          <li><em>“Olá, querida 💖”</em> · emoji + diminutivo</li>
+        </ul>
+      </div>
     </div>
   </div>
-</div>
-</body></html>
+</body>
+
+</html>

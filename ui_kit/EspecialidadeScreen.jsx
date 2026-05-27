@@ -10,7 +10,7 @@ function EspecialidadeScreen({ onNav }) {
             <h1 className="display-xl"><span className="italic-accent">Endometriose</span>.</h1>
             <p className="lead">
               Uma das doenças mais subdiagnosticadas da saúde da mulher. Não é normal sentir
-              dor que limita a sua vida — e há tratamento.
+              dor que limita a sua vida, e há tratamento.
             </p>
             <div style={{ display: "flex", gap: 12, marginTop: 24 }}>
               <Button variant="primary" icon="whatsapp" onClick={() => onNav("contato")}>Marcar avaliação</Button>
@@ -18,14 +18,14 @@ function EspecialidadeScreen({ onNav }) {
             </div>
           </div>
           <div>
-            <PhotoSlot caption="Imagem editorial — paciente em consulta, perfil suave" aspect="4/5" />
+            <PhotoSlot caption="Imagem editorial, paciente em consulta, perfil suave" aspect="4/5" />
           </div>
         </div>
       </Section>
 
       <Section id="sintomas" cream
         eyebrow="Sinais para observar"
-        title={<>Quando vale<br/>procurar <span className="italic-accent">avaliação</span>.</>}
+        title={<>Quando vale<br />procurar <span className="italic-accent">avaliação</span>.</>}
       >
         <div className="sintomas-grid">
           {sp.sintomas.map(s => (
@@ -35,12 +35,12 @@ function EspecialidadeScreen({ onNav }) {
             </article>
           ))}
         </div>
-        <p className="muted-note">Os sinais isolados não fecham diagnóstico — esta lista serve apenas como ponto de partida para a conversa.</p>
+        <p className="muted-note">Os sinais isolados não fecham diagnóstico, esta lista serve apenas como ponto de partida para a conversa.</p>
       </Section>
 
       <Section id="tratamento"
         eyebrow="Tratamento"
-        title={<>Clínico, hormonal,<br/>cirúrgico — ou tudo isso, na <span class="italic-accent">ordem certa</span>.</>}
+        title={<>Clínico, hormonal,<br />cirúrgico, ou tudo isso, na <span class="italic-accent">ordem certa</span>.</>}
         lead="A escolha entre os caminhos não é genérica. Depende da localização da doença, da intensidade da dor, do desejo de gestação e da resposta a tratamentos anteriores."
       >
         <div className="tratamento-grid">

@@ -7,11 +7,11 @@ function SobreScreen({ onNav }) {
           <div className="two-col-text">
             <span className="eyebrow">Sobre o doutor</span>
             <h1 className="display-xl">
-              Dr. Alysson<br/><span className="italic-accent">Zanatta</span>.
+              Dr. Alysson<br /><span className="italic-accent">Zanatta</span>.
             </h1>
             <p className="lead">
               Médico ginecologista e cirurgião, dedicado há mais de vinte anos ao cuidado integral
-              da saúde da mulher — com foco em endometriose, dor pélvica crônica e infertilidade.
+              da saúde da mulher, com foco em endometriose, dor pélvica crônica e infertilidade.
             </p>
             <div className="credentials">
               <span>CRM 19471/DF</span>
@@ -26,7 +26,7 @@ function SobreScreen({ onNav }) {
             </div>
           </div>
           <div>
-            <PhotoSlot caption="Retrato editorial — Dr. Alysson em pé, jaleco, luz natural" aspect="4/5" />
+            <PhotoSlot caption="Retrato editorial, Dr. Alysson em pé, jaleco, luz natural" aspect="4/5" />
           </div>
         </div>
       </Section>
@@ -53,8 +53,8 @@ function SobreScreen({ onNav }) {
 
       <Section id="filosofia"
         eyebrow="Filosofia"
-        title={<>Diagnóstico antes<br/>de <span className="italic-accent">cirurgia</span>.</>}
-        lead="Operar é uma decisão importante — e nem sempre a melhor. A nossa prática começa pela escuta, passa pela investigação e só termina em sala quando essa é, de fato, a melhor saída para você."
+        title={<>Diagnóstico antes<br />de <span className="italic-accent">cirurgia</span>.</>}
+        lead="Operar é uma decisão importante, e nem sempre a melhor. A nossa prática começa pela escuta, passa pela investigação e só termina em sala quando essa é, de fato, a melhor saída para você."
       >
         <div className="philosophy-grid">
           {[

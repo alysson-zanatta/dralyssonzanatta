@@ -1,39 +1,95 @@
 <!doctype html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="_card.css" />
-<title>Logo</title>
-<style>
-  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch;}
-  .panel { border: 1px solid var(--az-line); border-radius: 16px; padding: 26px; display: flex; align-items: center; justify-content: center; min-height: 140px;}
-  .panel.cream { background: var(--az-bg-cream); border-color: var(--az-line-soft);}
-  .panel.dark { background: var(--az-ink); border-color: transparent;}
-  .panel img { max-width: 100%; height: auto; max-height: 80px;}
-  .panel.dark img { filter: brightness(0) invert(1) opacity(0.92);}
-  .meta { font-size: 11px; color: var(--az-ink-4); margin-top: 6px;}
-  .clearspace { position: relative; padding: 32px; display: flex; align-items: center; justify-content: center;}
-  .clearspace::before { content: ""; position: absolute; inset: 8px; border: 1px dashed var(--az-primary-300); border-radius: 12px;}
-</style>
-</head><body>
-<div class="card">
-  <div class="card-eyebrow">Marca · Logotipo principal</div>
-  <div class="row">
-    <div>
-      <div class="panel"><img src="../assets/logo-alysson-zanatta.png" alt="Alysson Zanatta — Ginecologia e Endometriose" /></div>
-      <div class="meta">Versão padrão · uso sobre branco</div>
-    </div>
-    <div>
-      <div class="panel cream"><img src="../assets/logo-alysson-zanatta.png" alt="Alysson Zanatta" /></div>
-      <div class="meta">Sobre marfim — preferido para seções calmas</div>
-    </div>
-    <div>
-      <div class="panel clearspace"><img src="../assets/logo-alysson-zanatta.png" alt="Alysson Zanatta" /></div>
-      <div class="meta">Área de respiro mínima = altura da pétala mais alta</div>
-    </div>
-    <div>
-      <div class="panel dark"><img src="../assets/logo-alysson-zanatta.png" alt="Alysson Zanatta" /></div>
-      <div class="meta">Sobre tinta — wordmark vira branco (lotus mantém cor)</div>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="_card.css" />
+  <title>Logo</title>
+  <style>
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .panel {
+      border: 1px solid var(--az-line);
+      border-radius: 16px;
+      padding: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 140px;
+    }
+
+    .panel.cream {
+      background: var(--az-bg-cream);
+      border-color: var(--az-line-soft);
+    }
+
+    .panel.dark {
+      background: var(--az-ink);
+      border-color: transparent;
+    }
+
+    .panel img {
+      max-width: 100%;
+      height: auto;
+      max-height: 80px;
+    }
+
+    .panel.dark img {
+      filter: brightness(0) invert(1) opacity(0.92);
+    }
+
+    .meta {
+      font-size: 11px;
+      color: var(--az-ink-4);
+      margin-top: 6px;
+    }
+
+    .clearspace {
+      position: relative;
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clearspace::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px dashed var(--az-primary-300);
+      border-radius: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="card-eyebrow">Marca · Logotipo principal</div>
+    <div class="row">
+      <div>
+        <div class="panel"><img src="../assets/logo-alysson-zanatta.png"
+            alt="Alysson Zanatta, Ginecologia e Endometriose" /></div>
+        <div class="meta">Versão padrão · uso sobre branco</div>
+      </div>
+      <div>
+        <div class="panel cream"><img src="../assets/logo-alysson-zanatta.png" alt="Alysson Zanatta" /></div>
+        <div class="meta">Sobre marfim, preferido para seções calmas</div>
+      </div>
+      <div>
+        <div class="panel clearspace"><img src="../assets/logo-alysson-zanatta.png" alt="Alysson Zanatta" /></div>
+        <div class="meta">Área de respiro mínima = altura da pétala mais alta</div>
+      </div>
+      <div>
+        <div class="panel dark"><img src="../assets/logo-alysson-zanatta.png" alt="Alysson Zanatta" /></div>
+        <div class="meta">Sobre tinta, wordmark vira branco (lotus mantém cor)</div>
+      </div>
     </div>
   </div>
-</div>
-</body></html>
+</body>
+
+</html>

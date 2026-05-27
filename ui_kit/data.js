@@ -5,13 +5,13 @@ window.AZ_DATA = {
     title: "Dr. Alysson Zanatta",
     role: "Ginecologia · Endometriose · Cirurgia Laparoscópica",
     credentials: "CRM 19471/DF · CRM 113995/SP · RQE 11186/DF",
-    bio: "Há mais de vinte anos, o Dr. Alysson dedica sua prática à investigação cuidadosa e ao tratamento clínico-cirúrgico de doenças que ainda são pouco compreendidas. O consultório acolhe mulheres com endometriose, dor pélvica crônica e infertilidade — sem pressa, sem promessa, sem julgamento.",
+    bio: "Há mais de vinte anos, o Dr. Alysson dedica sua prática à investigação cuidadosa e ao tratamento clínico-cirúrgico de doenças que ainda são pouco compreendidas. O consultório acolhe mulheres com endometriose, dor pélvica crônica e infertilidade, sem pressa, sem promessa, sem julgamento.",
   },
   clinic: {
     address: "SEPS 707/909 · Centro Médico Júlio Adnet · Bloco B · Salas 320 e 321",
     city: "Brasília / DF",
     phone: "(61) 3222-1550",
-    whatsapp: "(61) 99922-5358",
+    whatsapp: "(61) 99922-5258",
     hours: "Seg a Sex · 8h – 18h",
     instagram: "@alyssonzanatta",
     youtube: "youtube.com/@alyssonzanatta",
@@ -39,7 +39,7 @@ window.AZ_DATA = {
     {
       id: "dor",
       title: "Cólicas menstruais e dor pélvica",
-      summary: "Tempo de consulta para entender a sua história — exames pedidos só depois.",
+      summary: "Tempo de consulta para entender a sua história, exames pedidos só depois.",
       icon: "wave",
       sintomas: ["Dor que limita o dia a dia", "Falta ao trabalho ou estudo", "Anti-inflamatórios sem efeito", "Dor entre os ciclos"],
     },
@@ -61,7 +61,7 @@ window.AZ_DATA = {
       who: "Paciente · 41 anos · Goiânia",
     },
     {
-      quote: "Um atendimento sério, técnico e humano. Não vendem milagre — eles trabalham.",
+      quote: "Um atendimento sério, técnico e humano. Não vendem milagre, eles trabalham.",
       who: "Paciente · 29 anos · Brasília",
     },
   ],

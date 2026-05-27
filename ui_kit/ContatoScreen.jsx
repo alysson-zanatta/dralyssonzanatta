@@ -8,10 +8,10 @@ function ContatoScreen({ onNav }) {
         <div className="two-col">
           <div className="two-col-text">
             <span className="eyebrow">Contato</span>
-            <h1 className="display-xl">Fale com<br/>a <span className="italic-accent">secretaria</span>.</h1>
+            <h1 className="display-xl">Fale com<br />a <span className="italic-accent">secretaria</span>.</h1>
             <p className="lead">
               Atendimento por WhatsApp em horário comercial. Para retorno fora do horário,
-              deixe sua mensagem — respondemos no próximo dia útil.
+              deixe sua mensagem, respondemos no próximo dia útil.
             </p>
 
             <ul className="contact-list">
