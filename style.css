@@ -204,6 +204,14 @@ main.screen {
   display: flex;
   gap: var(--az-sp-3);
   margin-top: var(--az-sp-3);
+  flex-wrap: wrap;
+}
+
+.btn-group {
+  display: flex;
+  gap: var(--az-sp-3);
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 .hero-media {
@@ -1206,6 +1214,18 @@ main.screen {
 @media (max-width: 768px) {
   .nav {
     padding: 0 var(--az-sp-4);
+  }
+
+  .hero-actions,
+  .btn-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .az-btn,
+  .btn-group .az-btn {
+    width: 100%;
+    justify-content: center;
   }
 
   /* --- Hamburguer Menu Toggle --- */

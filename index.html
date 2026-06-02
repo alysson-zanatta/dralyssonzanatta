@@ -183,7 +183,7 @@
                   style="font-family: var(--az-font-display); font-size: 20px; font-weight: 600; color: var(--az-primary-700);">
                   Endometriose: <span style="font-style: italic;">informe-se e mude sua história.</span>
                 </div>
-                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <div class="btn-group">
                   <button class="az-btn az-btn--primary btn-whatsapp-action">
                     <span>Agendar consulta pelo WhatsApp</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
@@ -484,7 +484,7 @@
             </div>
           </div>
 
-          <div style="display: flex; justify-content: center; gap: 12px;">
+          <div class="btn-group" style="justify-content: center;">
             <button class="az-btn az-btn--primary btn-whatsapp-action">
               <span>Agendar consulta pelo WhatsApp</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
@@ -564,7 +564,7 @@
                 </p>
               </div>
 
-              <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+              <div class="btn-group">
                 <button class="az-btn az-btn--primary" data-nav="contato">
                   <span>Agendar avaliação</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
@@ -583,12 +583,26 @@
                     <line x1="10" y1="14" x2="21" y2="3" />
                   </svg>
                 </a>
+                <a href="https://buscatextual.cnpq.br/buscatextual/preview.do?metodo=apresentar&id=K4452678A6" target="_blank" class="az-btn az-btn--ghost"
+                  style="text-decoration: none;">
+                  <span>Curriculum Lattes</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
               </div>
             </div>
-            <div>
-              <img src="https://i.postimg.cc/XYVzhgHC/Alysson-Zanatta-Endomig.jpg"
-                alt="Retrato do Dr. Alysson Zanatta com jaleco médico em fundo branco."
-                style="aspect-ratio: 4/5; width: 100%; object-fit: cover;">
+            <div class="hero-media">
+              <div class="hero-photo">
+                <img src="https://i.postimg.cc/XYVzhgHC/Alysson-Zanatta-Endomig.jpg"
+                  alt="Retrato profissional do Dr. Alysson Zanatta com jaleco médico em fundo branco.">
+              </div>
+              <span class="hero-lotus" aria-hidden="true">
+                <img src="./assets/logo-alysson-zanatta.png" alt="">
+              </span>
             </div>
           </div>
         </div>
@@ -616,6 +630,34 @@
               <div>
                 <h4>Residência em Ginecologia e Obstetrícia</h4>
                 <p>Universidade Estadual de Londrina (UEL), Londrina/PR</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-year">2005</span>
+              <div>
+                <h4>Especialização em Endoscopia Ginecológica</h4>
+                <p>Hospital Pérola Byington, São Paulo/SP</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-year">2008</span>
+              <div>
+                <h4>Especialização em Uroginecologia</h4>
+                <p>UNIFESP, Escola Paulista de Medicina, São Paulo/SP</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-year">2012</span>
+              <div>
+                <h4>Especialista em Neuropelveologia Nível II</h4>
+                <p>The International Society of Neuropelveology, Zurique, Suíça</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-year">2013</span>
+              <div>
+                <h4>Doutorado em Medicina</h4>
+                <p>Universidade de São Paulo (USP), São Paulo/SP</p>
               </div>
             </li>
             <li>
@@ -691,7 +733,7 @@
                 na correta identificação dos focos e no desenho de estratégias personalizadas para o controle da dor e
                 restauração da fertilidade.
               </p>
-              <div style="display: flex; gap: 12px; margin-top: var(--az-sp-4);">
+              <div class="btn-group" style="margin-top: var(--az-sp-4);">
                 <button class="az-btn az-btn--primary btn-whatsapp-action">
                   <span>Marcar avaliação</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
@@ -819,8 +861,7 @@
                 <span class="faq-toggle">+</span>
               </summary>
               <p>Não. O atendimento no consultório é exclusivamente particular (não atendemos convênios). Entre em
-                contato com a recepção para obter informações sobre valores, formas de pagamento e agendamento: (61)
-                3222-1550 ou
+                contato com a recepção para obter informações sobre valores, formas de pagamento e agendamento pelo WhatsApp <a class="btn-whatsapp-action" style="font-weight: 600; cursor: pointer;">(61) 99922-5258</a>, telefone (61) 3222-1550 ou e-mail
                 recepcao@az.med.br.</p>
             </details>
 
@@ -951,7 +992,7 @@
                 </li>
               </ul>
 
-              <div style="display: flex; gap: 12px; margin-top: 8px;">
+              <div class="btn-group" style="margin-top: 8px;">
                 <button class="az-btn az-btn--primary btn-whatsapp-action">
                   <span>Abrir WhatsApp</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
