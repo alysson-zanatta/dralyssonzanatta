@@ -19,7 +19,7 @@ The system was authored from the project briefing (`uploads/Dr. Alysson briefing
 | | |
 |---|---|
 | **Doctor** | Alysson Zanatta |
-| **CRM** | 19471/DF · 113995/SP · RQE 11186/DF |
+| **CRM** | 19471/DF · 113992/SP · RQE 11386/DF |
 | **Especialidades** | Ginecologia · Endometriose · Cirurgia Ginecológica Laparoscópica · Infertilidade Feminina |
 | **Foco principal** | Cirurgias e procedimentos hospitalares |
 | **Personas** | Mulheres com Endometriose · Mulheres com TPM Crônica · Mulheres com Infertilidade |
@@ -31,7 +31,7 @@ The system was authored from the project briefing (`uploads/Dr. Alysson briefing
 | **Telefone** | (61) 3222-1550 |
 | **WhatsApp** | (61) 99922-5258 |
 | **Horário** | Seg a Sex, 8h–18h |
-| **Social** | youtube.com/@alyssonzanatta · instagram.com/alyssonzanatta |
+| **Social** | youtube.com/@alyssonzanatta · instagram.com/dr.alyssonzanatta |
 
 ---
 

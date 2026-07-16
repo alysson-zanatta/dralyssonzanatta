@@ -16,9 +16,9 @@ function SobreScreen({ onNav }) {
             <div className="credentials">
               <span>CRM 19471/DF</span>
               <span className="dot">·</span>
-              <span>CRM 113995/SP</span>
+              <span>CRM 113992/SP</span>
               <span className="dot">·</span>
-              <span>RQE 11186/DF</span>
+              <span>RQE 11386/DF</span>
             </div>
             <div style={{ display: "flex", gap: 12, marginTop: 24 }}>
               <Button variant="primary" icon="arrow" onClick={() => onNav("contato")}>Agendar avaliação</Button>

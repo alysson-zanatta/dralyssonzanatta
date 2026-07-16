@@ -4,7 +4,7 @@ window.AZ_DATA = {
     name: "Alysson Zanatta",
     title: "Dr. Alysson Zanatta",
     role: "Ginecologia · Endometriose · Cirurgia Laparoscópica",
-    credentials: "CRM 19471/DF · CRM 113995/SP · RQE 11186/DF",
+    credentials: "CRM 19471/DF · CRM 113992/SP · RQE 11386/DF",
     bio: "Há mais de vinte anos, o Dr. Alysson dedica sua prática à investigação cuidadosa e ao tratamento clínico-cirúrgico de doenças que ainda são pouco compreendidas. O consultório acolhe mulheres com endometriose, dor pélvica crônica e infertilidade, sem pressa, sem promessa, sem julgamento.",
   },
   clinic: {
@@ -13,7 +13,7 @@ window.AZ_DATA = {
     phone: "(61) 3222-1550",
     whatsapp: "(61) 99922-5258",
     hours: "Seg a Sex · 8h – 18h",
-    instagram: "@alyssonzanatta",
+    instagram: "@dr.alyssonzanatta",
     youtube: "youtube.com/@alyssonzanatta",
   },
   stats: [
